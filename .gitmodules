@@ -1,0 +1,9 @@
+[submodule "soma-ai"]
+	path = soma-ai
+	url = https://github.com/yamazhen/soma-ai
+[submodule "soma-server"]
+	path = soma-server
+	url = https://github.com/yamazhen/soma-server
+[submodule "soma-electron"]
+	path = soma-electron
+	url = https://github.com/yamazhen/soma-electron
